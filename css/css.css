@@ -1,0 +1,168 @@
+/**
+ * file: css/css.css
+ * purpose: styling
+ **/
+
+/* Remove whitespace on top of certain browsers */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  /* skrifttype*/
+font-family: 'Times New Roman', Times, serif;
+
+
+/* skriftstørrelse*/
+font-size: 1.5rem;}
+
+
+
+
+
+/* Define variables in the :root */
+ 
+
+/* Use your variables on elements along these lines */
+/*
+:root {
+  --contrast: lime;
+  --backgr: #000;
+}
+
+--- You can use the variables like this ---
+
+ main {
+   color: var(--contrast);
+   background-color: var(--backgr);
+ }
+*/
+
+
+h1{color:rgba(255, 255, 255, 0.871);
+font-family: 'Times New Roman', Times, serif;
+font-size: 700%;
+
+}
+
+
+aside{color: rgb(252, 252, 252);}
+
+
+h2{color:rgb(255, 255, 255);
+  font-family:'Times New Roman', Times, serif;
+  font-size: 80%;
+}
+
+
+
+p{ color: beige;
+font-size: 70%;
+}
+
+
+
+
+
+
+/* Billeder i 100% */
+img {
+  width: 100%;
+}
+
+
+.flex {
+  display: flex;
+}
+
+
+
+#topnav{
+  background-color: rgb(34, 23, 1);
+  color: #fff;
+}
+
+#topnav a {
+  color: #fff;
+}
+
+
+#topnav a:hover {
+  color: #fff;
+}
+
+
+
+/* HERO i <header> */
+header{
+  height:100vh;
+  position:relative;   /* danner stacking context */
+  z-index:0;
+
+  /* baggrundsbillede der bliver stående */
+  background-image:url('../images/heroburger.png');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;   /* ← nøglen til at andre ruller "foran" */
+  
+  /* centrér evt. hero-tekst */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVT DESIGN*/
+
+
+body {background: rgb(34, 23, 1);}
+
+
+
+
+@media (max-width: 600px) {
+  body {
+    background-color:  rgb(34, 23, 1);
+  }
+
+  #stemning {
+    display: block; /* kun hvis du vil slå flex fra på mobil */
+  }
+}
+
+
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    background-color: rgb(34, 23, 1);
+  }
+
+  #stemning {
+    display: block; /* igen: kun hvis du vil slå flex fra */
+  }
+}
+
+
+footer {color: #fff;
+font-size: 100%;}
+
+
+
+
+
